@@ -1,0 +1,120 @@
+/* Estilo general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+  margin: 0;
+  padding-top: 30px;
+}
+
+/* Contenedor principal */
+.container {
+  background: #fff;
+  width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  padding: 20px 30px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  text-align: center;
+  color: #2E3A59;
+}
+
+/* Login */
+.login-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-box button {
+  margin-top: 10px;
+  background-color: #2E3A59;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background-color: #5563DE;
+}
+
+/* Contenido */
+#contenido {
+  margin-top: 20px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+/* Campos generados */
+#campos input {
+  margin: 5px 0;
+  padding: 5px;
+  width: 80px;
+}
+
+/* Botón calcular */
+.calcular-btn {
+  background-color: #5563DE;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  margin: 15px auto;
+  transition: 0.3s;
+}
+
+.calcular-btn:hover {
+  background-color: #2E3A59;
+}
+
+/* Resultado */
+#resultado {
+  text-align: center;
+  font-weight: bold;
+  color: #2E3A59;
+  font-size: 1.1em;
+}
+
+/* Opciones */
+.opciones {
+  background-color: #f3f4ff;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* Imagen y video */
+.media {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.media img {
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}

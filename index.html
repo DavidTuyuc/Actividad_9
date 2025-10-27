@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Promedio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Login del Sistema</h1>
+    <div class="login-box">
+      <label>Usuario:</label>
+      <input type="text" id="usuario" placeholder="Ingrese usuario">
+      <label>Contraseña:</label>
+      <input type="password" id="clave" placeholder="Ingrese contraseña">
+      <button onclick="login()">Ingresar</button>
+    </div>
+
+    <div id="contenido" style="display:none;">
+      <h2>Calculadora de Promedio</h2>
+
+      <div class="input-box">
+        <label>Ingrese cantidad de notas:</label>
+        <input type="number" id="cantidad" min="1">
+        <button onclick="generarCampos()">Aceptar</button>
+      </div>
+
+      <div id="campos"></div>
+      <button class="calcular-btn" onclick="calcularPromedio()">Calcular Promedio</button>
+      <p id="resultado"></p>
+
+      <div class="opciones">
+        <h3>Opciones adicionales</h3>
+        <label><input type="checkbox" id="bonus"> Agregar 5 puntos extra</label><br>
+        <label>Seleccione tipo de promedio:</label><br>
+        <input type="radio" name="tipo" value="aritmetico" checked> Aritmético<br>
+        <input type="radio" name="tipo" value="ponderado"> Ponderado
+      </div>
+
+      <div class="media">
+        <img src="imagen.jpg" width="250" alt="Imagen decorativa"><br>
+        <video width="350" controls>
+          <source src="video.mp4" type="video/mp4">
+          Tu navegador no soporta videos.
+        </video>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
